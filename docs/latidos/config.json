@@ -1,0 +1,14 @@
+{
+ "umbral": 0.5,
+ "latidos": "latidos.json",
+ "modelos": [
+  {
+   "nombre": "Optuna #11 · float32",
+   "archivo": "latidos_float32.onnx"
+  },
+  {
+   "nombre": "Optuna #11 · INT8 estática",
+   "archivo": "latidos_int8.onnx"
+  }
+ ]
+}
