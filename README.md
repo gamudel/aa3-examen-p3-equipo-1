@@ -7,7 +7,7 @@ Examen del Parcial III de IN1042 (Aprendizaje Automático III) · Otoño 2026 ·
 - Fernando León Franco
 - Rodrigo Mendoza Rodriguez
 
-**Quién hizo qué:** (por integrante; debe verse también en los *commits*)
+**Quién hizo qué:** 
 - **Gael Arturo Muñoz Delgado:** Problema 1 · CardioRitmo (`ecg/`): búsqueda con Optuna, elección, exportación a ONNX y cuantización INT8.
 - **Fernando León Franco:** Problema 2 · TrasladoSeguro (`taxi/`): Q-learning, SARSA, evaluación del cliente y el episodio con lluvia.
 - **Rodrigo Mendoza Rodriguez:** la página del celular (`docs/latidos/`), GitHub Pages y las pruebas y capturas en el celular.
