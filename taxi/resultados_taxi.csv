@@ -1,0 +1,5 @@
+modelo,episodios,recompensa_media,entregados_pct,pasos_promedio,ilegales,cumple,elegido
+al azar,0,-765.2,7.0,195.08,6351,False,False
+Q-learning,5000,5.18,100.0,15.82,0,True,True
+SARSA,5000,2.42,99.0,18.37,0,False,False
+SARSA,20000,5.12,100.0,15.88,0,True,False
